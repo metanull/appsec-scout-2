@@ -16,6 +16,11 @@ app-laravel/storage/framework/views
 
 legacy-code
 
+# Local side tool: its dependencies, its local config and its architecture snapshot never enter a build context
+tools/ea-mcp/node_modules
+tools/ea-mcp/data
+tools/ea-mcp/ea-mcp.config.json
+
 bfg.jar
 **/bfg*.jar
 composer.phar

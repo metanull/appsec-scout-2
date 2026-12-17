@@ -1,0 +1,19 @@
+{
+  "organization": "<azure-devops-organization>",
+  "project": "<project-holding-the-export-pipelines>",
+  "structurizrPortfolioIdProperty": "<structurizr-element-property-holding-the-portfolio-row-number>",
+  "sources": {
+    "portfolio": {
+      "definitionId": 0,
+      "artifact": "<portfolio-export-artifact-name>"
+    },
+    "turboea": {
+      "definitionId": 0,
+      "artifact": "<turboea-export-artifact-name>"
+    },
+    "structurizr": {
+      "definitionId": 0,
+      "artifact": "<structurizr-data-artifact-name>"
+    }
+  }
+}
